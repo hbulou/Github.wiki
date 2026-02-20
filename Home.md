@@ -1,5 +1,7 @@
 Welcome to the Github wiki!
 
+[old](https://github.com/hbulou/M2P2_HEA/wiki/GitHub)
+
 # Table des matières
 
 [source](https://gemini.google.com/app/98fd6d8bb02911b3)
