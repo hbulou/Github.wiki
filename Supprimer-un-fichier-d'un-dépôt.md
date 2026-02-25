@@ -43,7 +43,7 @@ git rm --cached nom_du_fichier.py
 ```
 
 
-2. **Ajoutez le nom du fichier dans votre `.gitignore**` pour éviter qu'il ne soit de nouveau envoyé par erreur la prochaine fois.
+2. **Ajoutez le nom du fichier dans votre `.gitignore`** pour éviter qu'il ne soit de nouveau envoyé par erreur la prochaine fois.
 3. **Validez et envoyez :**
 ```bash
 git commit -m "Retrait du fichier du dépôt (conservé en local)"
