@@ -8,6 +8,8 @@ Welcome to the Github wiki!
 
 [Créer un dépôt GitHub à partir d'un fichier local](https://github.com/hbulou/Github/wiki/Cr%C3%A9er-un-d%C3%A9p%C3%B4t-GitHub-%C3%A0-partir-d'un-fichier-local)
 
+[Ajouter un fichier/répertoire à un dépôt]()
+
 [Supprimer un fichier d'un dépôt](https://github.com/hbulou/Github/wiki/Supprimer-un-fichier-d'un-d%C3%A9p%C3%B4t)
 
 [Vérification de l'état d'un dépôt](https://github.com/hbulou/Github/wiki/V%C3%A9rification-de-l'%C3%A9tat-d'un-d%C3%A9p%C3%B4t)
