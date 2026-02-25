@@ -13,3 +13,5 @@ Welcome to the Github wiki!
 [Supprimer un fichier d'un dépôt](https://github.com/hbulou/Github/wiki/Supprimer-un-fichier-d'un-d%C3%A9p%C3%B4t)
 
 [Vérification de l'état d'un dépôt](https://github.com/hbulou/Github/wiki/V%C3%A9rification-de-l'%C3%A9tat-d'un-d%C3%A9p%C3%B4t)
+
+[Récupérer un dépôt](https://github.com/hbulou/Github/wiki/R%C3%A9cup%C3%A9rer-un-d%C3%A9p%C3%B4t)
