@@ -1,4 +1,3 @@
-# Créer un dépôt GitHub à partir d'un fichier local
 
 [cf](https://gemini.google.com/app/98fd6d8bb02911b3)
 
