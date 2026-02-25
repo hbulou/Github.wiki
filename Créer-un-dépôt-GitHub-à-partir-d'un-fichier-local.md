@@ -38,7 +38,7 @@
 1. Lier le dépôt local au dépôt distant (GitHub)
    git remote add origin https://github.com/votre-pseudo/ATOMOD.git
 ou
-   git remote set-url origin git@github.com:hbulou/ATOMOD.git         # pour utliser ssh avec une clefs publique
+   git remote add origin git@github.com:hbulou/ATOMOD.git         # pour utliser ssh avec une clefs publique
 </pre>
 <pre>
 2. Envoyer vos fichiers vers GitHub
