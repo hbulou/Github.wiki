@@ -4,7 +4,7 @@ Voici les différentes façons de procéder :
 
 ## 1. La méthode classique (SSH)
 
-Puisque vous avez configuré votre **clé SSH** (ce qui est fortement recommandé), c'est la méthode la plus simple et la plus rapide.
+La méthode la plus simple, la plus rapide  est d'utiliser une **clé SSH** (ce qui est fortement recommandé.  Il faut toutefois au préalable l'avoir configurée pour que cette méthode fonctionne).
 
 1. Sur GitHub, allez sur la page de votre dépôt.
 2. Cliquez sur le bouton vert **Code**.
