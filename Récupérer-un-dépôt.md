@@ -4,7 +4,7 @@ Voici les différentes façons de procéder :
 
 ## 1. La méthode classique (SSH)
 
-La méthode la plus simple, la plus rapide  est d'utiliser une **clé SSH** (ce qui est fortement recommandé.  Il faut toutefois au préalable l'avoir configurée pour que cette méthode fonctionne).
+La méthode la plus simple, la plus rapide  est d'utiliser une **clé SSH**. C'est la méthode fortement recommandé.  Il faut toutefois au préalable l'avoir configurée pour que cette méthode fonctionne. Si ce n'est pas le cas, la procédure pour le faire est décrite [ici](https://github.com/hbulou/Github/wiki/Cr%C3%A9er-une-clef-SSH-associ%C3%A9e-au-compte-GitHub).
 
 1. Sur GitHub, allez sur la page de votre dépôt.
 2. Cliquez sur le bouton vert **Code**.
